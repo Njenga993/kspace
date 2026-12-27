@@ -1,6 +1,6 @@
 <template>
   <section id="experience" class="sec wrap">
-    <div class="k-head"><h2>Four commits so far</h2><p>My career as a git log. Pick an entry to see what changed.</p></div>
+    <div class="k-head"><h2>Six commits so far</h2><p>My career as a git log. Pick an entry to see what changed.</p></div>
     <div class="k-box log">
       <ol role="tablist" aria-label="Jobs" aria-orientation="vertical" @keydown="keys">
         <li v-for="(j, i) in jobs" :key="j.place" role="presentation"><button :id="`job-${i}`" ref="tabs" class="k-item" :class="{ on: i === at }" type="button" role="tab" :aria-selected="i === at" :tabindex="i === at ? 0 : -1" aria-controls="diff" @click="at = i"><i class="k-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v6M12 16v6M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" /></svg></i><div><b>{{ j.role }}</b><span>{{ j.place }}</span><span>{{ j.when }}</span></div><code>{{ hash(j) }}</code></button></li>

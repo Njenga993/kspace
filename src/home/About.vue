@@ -1,10 +1,10 @@
 <template>
   <section id="about" class="sec wrap">
-    <div class="k-head"><h2>I work where the software gets used</h2><p>At Nyakazi Organics I run the online shop, the branding and the point-of-sale system. The team sells with what I build, so I hear quickly what works and what doesn’t.</p></div>
+    <div class="k-head"><h2>I work where the software gets used</h2><p>I ran the shop and the till system at Nyakazi Organics, and won Kagoo its first paying customer in Kenya. So I build with the people selling, buying and serving in mind.</p></div>
     <div class="k-box about">
       <figure class="k-in"><img :src="portrait" alt="Kelvin Kamau in a cap, looking to the side" width="900" height="822" loading="lazy" /><figcaption><span class="k-chip">Kelvin Kamau</span><time class="k-chip">{{ clock }} in Nairobi</time></figcaption></figure>
       <div class="side">
-        <p class="big">I also take on freelance projects for NGOs, shops and growing companies in East Africa, from the first sketch to the live site.</p>
+        <p class="big">Now I work independently. I’m building UwanjaOS, and I take on websites and remote support for NGOs, shops and growing companies.</p>
         <div class="facts"><div v-for="f in facts" :key="f[1]" class="k-item"><i class="k-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><path :d="glyph[f[0]]" /></svg></i><p><b>{{ f[1] }}</b><span>{{ f[2] }}</span></p></div></div>
         <a class="k-more" :href="contact.resume" target="_blank" rel="noopener">Open my résumé<svg viewBox="0 0 24 24" aria-hidden="true"><path :d="glyph.arrow" /></svg></a>
       </div>
@@ -19,7 +19,7 @@ import { contact } from './data.js'
 import { glyph } from './glyph.js'
 const facts = [
   ['study', 'Studied', 'BSc Information Science, Meru University of Science and Technology, 2020 to 2024'],
-  ['bag', 'Open to', 'Full-time roles, contracts and freelance projects'],
+  ['bag', 'Open to', 'Developer jobs, internships, fellowships and freelance work, on site or remote'],
   ['chat', 'Speaks', 'English and Kiswahili'],
   ['ball', 'Off the clock', 'Football, gaming, music and a good book'],
 ]

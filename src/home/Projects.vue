@@ -1,6 +1,6 @@
 <template>
   <section id="projects" class="projects"><div class="sec wrap">
-    <div class="k-head"><h2>Work that’s out in the world</h2><p>Ten projects for shops, farms, builders and football. Open one to look inside.</p></div>
+    <div class="k-head"><h2>Work that’s out in the world</h2><p>Twelve projects for shops, farms, builders and football. Open one to look inside.</p></div>
     <div class="k-box row" @keydown="keys">
       <article v-for="(p, i) in projects" :key="p.id" class="k-in" :class="{ on: i === at, warm: i % 2 }">
         <img :src="p.image" :alt="i === at ? `Screenshot of ${p.name}` : ''" loading="lazy" width="1400" height="686" />
@@ -32,7 +32,7 @@ import { projects } from './data.js'
 const at = ref(0), inside = ref(0), dlg = ref(null)
 let timer
 // A short pause, so sweeping the mouse across does not set every strip off
-const hover = i => { if (matchMedia('(hover: hover) and (min-width: 861px)').matches) timer = setTimeout(() => { at.value = i }, 130) }
+const hover = i => { if (matchMedia('(hover: hover) and (min-width: 1101px)').matches) timer = setTimeout(() => { at.value = i }, 130) }
 const stop = () => clearTimeout(timer)
 function keys(e) {
   const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]
@@ -56,8 +56,7 @@ dialog { width: min(1040px, 100vw); max-width: none; max-height: 92dvh; margin: 
 header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 14px 14px 14px clamp(14px, 3vw, 30px); background: var(--panel); } .x { flex: none; width: 46px; height: 46px; padding: 12px; border: 0; border-radius: 50%; background: var(--hover); cursor: pointer; } .x:hover { background: var(--text); color: var(--bg); } .x svg { display: block; stroke: currentColor; stroke-width: 2.5; }
 .case > img { display: block; width: 100%; height: auto; border-radius: 19px; } .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 26px clamp(26px, 5vw, 60px); padding: clamp(22px, 4vw, 40px); } h4 { margin: 0 0 6px; font-size: 18px; font-weight: 650; } .cols ul { margin: 0 0 24px; padding-left: 20px; } .cols li { margin-bottom: 6px; } .cols li::marker { color: var(--accent); } .cols .acts { margin-top: 24px; } blockquote { margin: 26px 0 0; padding: 20px 22px; border-radius: 16px; background: var(--hover); } blockquote footer { margin-top: 8px; font-weight: 700; }
 nav { display: flex; justify-content: space-between; border-top: 1px solid var(--line); } nav button { padding: 20px clamp(20px, 4vw, 40px); border: 0; background: none; font-weight: 600; color: var(--soft); cursor: pointer; } nav button:hover { color: var(--text); }
-@media (max-width: 1100px) and (min-width: 861px) { .tab span { font-size: 16px; } }
-@media (max-width: 860px) {
+@media (max-width: 1100px) {
   .cols { grid-template-columns: minmax(0, 1fr); } .row { flex-direction: column; height: auto; } article { flex: none; height: 72px; } article.on { height: auto; } .tab span { writing-mode: horizontal-tb; rotate: none; translate: 0 50%; left: 14px; bottom: 50%; padding: 7px 14px; }
   .on > img { position: static; height: auto; border-radius: 0; } .info { position: static; display: none; } .on .info { display: block; } .info > div { width: auto; padding: 22px 20px 26px; } h3 { font-size: 27px; } em { display: block; margin: 6px 0 0; } dialog { max-height: 100dvh; border-radius: 0; border: 0; }
 }

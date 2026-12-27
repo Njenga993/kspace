@@ -25,18 +25,18 @@ export const menus = [
     items: [
       { icon: 'till', name: 'SellSync POS', text: 'Sales and stock for shops.', open: 'sellsync' },
       { icon: 'leaf', name: 'Nyakazi Organics', text: 'A shop that sells on WhatsApp.', open: 'nyakazi' },
-      { icon: 'ticket', name: 'Seed Conference', text: 'Online registration for delegates.', open: 'conference' },
+      { icon: 'bed', name: 'Seeds Village', text: 'Farm stays, booked on WhatsApp.', open: 'village' },
       { icon: 'people', name: 'Seed Savers Network', text: 'A home for farmers and donors.', open: 'seedsavers' },
     ],
     card: { icon: 'ball', name: 'UwanjaOS', text: 'Football leagues, run properly. In development now.', open: 'uwanjaos' } },
   { id: 'about', name: 'About', tint: [0.3, 0.46, 1], more: ['More about me', '#about'],
     items: [
-      { icon: 'page', name: 'Résumé', text: 'Two pages, ready to print.', href: contact.resume, out: true },
+      { icon: 'page', name: 'Résumé', text: 'Work history, skills and projects.', href: contact.resume, out: true },
       { icon: 'code', name: 'GitHub', text: 'Read the code itself.', href: contact.github, out: true },
       { icon: 'people', name: 'LinkedIn', text: 'Work history and contacts.', href: contact.linkedin, out: true },
       { icon: 'chat', name: 'X', text: 'Short posts and updates.', href: contact.x, out: true },
     ],
-    card: { icon: 'person', name: 'Kelvin Kamau', text: 'Developer and digital manager, based in Nairobi.', href: '#about' } },
+    card: { icon: 'person', name: 'Kelvin Kamau', text: 'Full-stack developer, based in Nairobi.', href: '#about' } },
   { id: 'contact', name: 'Contact', tint: [0.12, 0.76, 0.46], more: ['Write me a message', '#contact'],
     items: [
       ...contact.phones.map(phone => ({ icon: 'phone', name: phone.show, phone })),
@@ -56,7 +56,9 @@ export const skills = [
 ]
 
 export const jobs = [
-  { role: 'Developer and digital manager', place: 'Nyakazi Organics', when: '2024 to now', text: 'I run everything digital for an organic food company: its online shop, its branding and the point-of-sale system the team sells with.', did: ['Built a POS system that cut checkout time by 40%', 'Brought the site’s Lighthouse performance score above 95', 'Tripled social media engagement with one consistent brand'], tools: 'React, TypeScript, Django, PostgreSQL, Figma' },
+  { role: 'Independent developer', place: 'Kspace', when: '2026 to now', text: 'I build and redesign websites for clients, give companies remote support job by job, and build UwanjaOS, my own platform for football leagues.', did: ['Redesigned seven client websites and put them live', 'Set up automatic deployment, so a push to GitHub updates the live site', 'Built UwanjaOS with more than 500 automated tests behind it'], tools: 'React, TypeScript, Django, PostgreSQL, GitHub Actions' },
+  { role: 'Business development and customer success', place: 'Kagoo Inc.', when: '2026, three months', text: 'I took a business software platform to companies in Kenya, and looked after the ones that came on board.', did: ['Won the company’s first paying customer in Kenya, a pharmacy', 'Ran demos, and trained new teams to use the platform', 'Opened talks with Kenyan software firms as partners'], tools: 'Sales demos, onboarding, training, weekly reporting' },
+  { role: 'Developer and digital manager', place: 'Nyakazi Organics', when: '2024 to early 2026', text: 'I ran everything digital for an organic food company: its online shop, its branding and the point-of-sale system the team sold with.', did: ['Built a POS system that cut checkout time by 40%', 'Brought the site’s Lighthouse performance score above 95', 'Tripled social media engagement with one consistent brand'], tools: 'React, TypeScript, Django, PostgreSQL, Figma' },
   { role: 'Full stack developer', place: 'Desiderata Consultancy and Techlungs Technology', when: '2023 to 2024', text: 'I built dashboards, APIs and marketing sites for the clients of both firms, and learned to keep a codebase tidy.', did: ['Worked on more than 15 client projects', 'Cut page load times by 60%', 'Built more than 20 landing pages and a component library the whole team reused'], tools: 'Laravel, PHP, Vue.js, MySQL, PostgreSQL' },
   { role: 'ICT intern', place: 'Directorate of Immigration, Nyayo House', when: '2022 to 2023', text: 'I supported the people and systems in a busy government department.', did: ['Wrote Python scripts that took over repetitive data handling', 'Supported databases and network security checks', 'Fixed day-to-day technical problems for staff'], tools: 'Python, databases, networks, technical support' },
   { role: 'ICT intern', place: 'Kenya National Library Service, Nakuru', when: '2021 to 2022', text: 'My first commit: putting a public library’s digital resources in order.', did: ['Catalogued and indexed digital resources', 'Trained library users on the online services', 'Kept workstations and services running'], tools: 'Library systems, user training, technical support' },

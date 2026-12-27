@@ -105,7 +105,7 @@
         </p>
 
         <div class="about__actions anim" style="--d:0.72s">
-          <a href="/Kamau_Kelvin_Resume.pdf" class="btn-primary" download>
+          <a href="/KelvinNjenga_Kamau Resume.pdf" class="btn-primary" download>
             <i class="fas fa-download"></i>
             Download Resume
           </a>

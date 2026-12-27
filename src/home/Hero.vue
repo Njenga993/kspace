@@ -28,8 +28,8 @@ const columns = [
   { time: 95, tiles: [t('seeds', 'seedsavers', true), t('utable', 'uwanjaos'), t('elix', 'elixir'), t('nyak', 'nyakazi', true)] },
   { time: 80, tiles: [t('umatch', 'uwanjaos', true), t('agro', 'agrodakk'), t('conf', 'conference')] },
   { time: 105, tiles: [t('lamp', 'uwanjaos', true), t('sell', 'sellsync'), t('uteam', 'uwanjaos', true), t('grea', 'greania')] },
-  { time: 88, tiles: [t('conf', 'conference', true), t('uhome', 'uwanjaos'), t('inof', 'inofo', true)] },
-  { time: 98, tiles: [t('mary', 'mary'), t('lab', 'elixir', true), t('uscore', 'uwanjaos'), t('agro', 'agrodakk', true)] },
+  { time: 88, tiles: [t('bounty', 'bounty', true), t('uhome', 'uwanjaos'), t('inof', 'inofo', true)] },
+  { time: 98, tiles: [t('mary', 'mary'), t('village', 'village', true), t('uscore', 'uwanjaos'), t('agro', 'agrodakk', true)] },
 ]
 </script>
 
